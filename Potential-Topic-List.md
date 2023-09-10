@@ -22,4 +22,5 @@ Malware/Red Team Tools Development:
 * Cybersecurity has been my secondary (but still really interested) focus whilst training to obtain my CNCS degree. 
 * I have taken classes in ethical hacking and I have decided that there are a lot of great tools to attempt to gain entry to systems, so I want to take the next step in advancing my control over a compromised system.
 * This would entail creating a malware script that would be able to be used on a wide array of systems and obtaining all pertinent information from a system given a list of specifications. 
-* Additionally, I would like to see if automating quiet persistence and 
+* Additionally, I would like to see if automating quiet persistence and elevation could be possible.
+* I am interested in this topic as I love breaking into systems and just seeing how far I can get!
