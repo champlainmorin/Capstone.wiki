@@ -6,4 +6,5 @@ NUMS is a new platform that seeks to be an alternative to other user management 
 
 ## Kanban
 Here is a link to the Kanban board which is responsible for handling active tasks and completed objectives:
+
 [NUMS Project Page](https://github.com/users/champlainmorin/projects/1)
