@@ -22,4 +22,5 @@ So I have three main ideas in terms of project choice, with the main one being a
 * Developing a tool or suite of tools for the monitoring of network traffic.
 * Providing a service similar to a IDS (Intrusion Detection System), and give real-time analytics on what is happening on the network. 
 * Creating a way to create graphs and charts based on gathered information, and then exporting that data in an easily transferable format like CSV (Comma Separated Values).
-* Constructing 
+* Constructing a system for monitoring a variety of hosts as a form of host-based network monitoring.
+* This idea is more of an abstract set of ideas that could loosely be associated, and each one of these sub-ideas can be developed independently and then put together as a suite offering.
