@@ -1,6 +1,6 @@
 So I have three main ideas in terms of project choice, with the main one being an open-sourced project focusing on replacing some-to-all the functionality of Microsoft's popular tool: Active Directory. The second choice would definitely be malware development, as even if the first idea fails to be successful, I could still use some of my research into developing an Active Directory-like tool in order to find attack vectors in such a system. 
 
-Open Source Active Directory-like Project:
+*Open Source Active Directory-like Project:*
 * Systems administration has been my primary focus whilst training to obtain my CNCS degree. 
 * Active Directory is a suite of tools put out by Microsoft for the purposes of domain administration and organization for a network of computers used by a given business or other organization. 
 * It is inherently intertwined with the Windows ecosystem, and as such, is heavily proprietary. 
