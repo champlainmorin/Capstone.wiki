@@ -1,4 +1,4 @@
-So I have two main ideas in terms of project choice, with the main one being an open-sourced project focusing on replacing some-to-all the functionality of Microsoft's popular tool: Active Directory. The second choice would definitely be malware development, as even if the first idea fails to be successful, I could still use some of my research into developing an Active Directory-like tool in order to find attack vectors in such a system. 
+So I have three main ideas in terms of project choice, with the main one being an open-sourced project focusing on replacing some-to-all the functionality of Microsoft's popular tool: Active Directory. The second choice would definitely be malware development, as even if the first idea fails to be successful, I could still use some of my research into developing an Active Directory-like tool in order to find attack vectors in such a system. 
 
 Open Source Active Directory-like Project:
 * Systems administration has been my primary focus whilst training to obtain my CNCS degree. 
@@ -16,3 +16,10 @@ Malware/Red Team Tools Development:
 * This would entail creating a malware script that would be able to be used on a wide array of systems and obtaining all pertinent information from a system given a list of specifications. 
 * Additionally, I would like to see if automating quiet persistence and elevation could be possible.
 * I am interested in this topic as I love breaking into systems and just seeing how far I can get!
+
+
+Networking Infrastructure and Tool Development for Network Monitoring:
+* Developing a tool or suite of tools for the monitoring of network traffic.
+* Providing a service similar to a IDS (Intrusion Detection System), and give real-time analytics on what is happening on the network. 
+* Creating a way to create graphs and charts based on gathered information, and then exporting that data in an easily transferable format like CSV (Comma Separated Values).
+* Constructing 
